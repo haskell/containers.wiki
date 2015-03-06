@@ -17,6 +17,8 @@ cabal test
 cabal sdist
 ```
 
+Optionally, check for performance regressions by running the benchmarks against the current and the previous release and compare the output (somewhat of a manual process.)
+
 Optionally, you can push all commits to the git repo and wait for [our Travis build bot](https://travis-ci.org/haskell/containers) to report all green.
 
 Make sure you tag the repo in the end:
