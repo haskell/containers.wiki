@@ -1,5 +1,3 @@
-# Making a release
-
 Process:
  1. Check if there are any outstanding pull requests that can be easily merged.
  2. Bump the version number in containers.cabal according to the PVP.
